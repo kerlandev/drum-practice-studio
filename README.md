@@ -21,3 +21,8 @@ This is a portfolio overview. The application source and a live-app link are not
 **Portrait kit view**
 
 <img src="pocket-portrait.png" alt="Portrait drum kit with color-coded limb cues" width="350">
+
+
+**Timeline and practice interface**
+
+![Practice interface with timeline, drum kit, and playback controls](pocket-workflow.jpg)
