@@ -1,0 +1,140 @@
+.sections {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  background: #242730;
+  border-bottom: 1px solid #1c1f25;
+}
+.bands {
+  display: grid;
+}
+.bands button, .sections-title {
+  padding: 0;
+  gap: 7px;
+  border-radius: 0;
+  min-width: 0;
+  min-height: 0;
+  font-size: 12px;
+  font-weight: 720;
+  outline-offset: -3px;
+}
+.sections-title {
+  font-weight: 600;
+  color: #e2e7f1;
+}
+.sections-title svg {
+  height: 13px;
+  width: 13px;
+}
+.bands button {
+  container-type: inline-size;
+  border-left: 1px solid #222735;
+  overflow: hidden;
+}
+.bands span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-inline: 4px;
+}
+.bands b, .bands small {
+  display: none;
+}
+@container (max-width: 65px) {
+  .bands span { display: none; }
+  .bands b { display: inline; }
+}
+@container (min-width: 165px) {
+  .bands small {
+    display: block;
+    opacity: 0.75;
+    font-size: 11px;
+    font-weight: 650;
+  }
+}
+.bands button:hover { filter: brightness(1.1); }
+.sections-title:hover { background: #3b414e; }
+.section-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 88px 88px;
+  gap: 12px;
+}
+.section-fields label {
+  font-size: 13px;
+  font-weight: 650;
+}
+.section-fields input {
+  display: block;
+  font: inherit;
+  font-size: 15px;
+  width: 100%;
+  border: 1px solid #cfd2dc;
+  border-radius: 8px;
+  margin-top: 6px;
+  padding: 10px;
+  cursor: text;
+}
+.section-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+.section-presets button {
+  font-size: 13px;
+  min-height: 32px;
+  border-radius: 7px;
+}
+.section-presets button[aria-pressed=true],
+.section-presets button[aria-pressed=true]:hover {
+  color: #20232a;
+  box-shadow: inset 0 0 0 2px #20232a;
+}
+
+.song-overview {
+  position: relative;
+  display: flex;
+  height: 22px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.song-overview button {
+  container-type: inline-size;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  font-size: 11px;
+  font-weight: 730;
+  outline-offset: -3px;
+  overflow: hidden;
+  white-space: nowrap;
+  box-shadow: inset -1px 0 #fff;
+}
+.song-overview button:hover { filter: brightness(1.09); }
+.song-overview button[aria-current] { box-shadow: inset 0 0 0 2px #292e3d; }
+.song-overview i {
+  position: absolute;
+  height: 100%;
+  width: 3px;
+  transform: translateX(-50%);
+  background: var(--accent);
+  box-shadow: 0 0 0 1px white;
+  pointer-events: none;
+}
+.song-overview span { overflow: hidden; text-overflow: ellipsis; padding: 0 3px; }
+.song-overview b { display: none; }
+@container (max-width: 92px) {
+  .song-overview .long { display: none; }
+  .song-overview .long + b { display: inline; }
+}
+@container (min-width: 43px) and (max-width: 62px) {
+  .song-overview .short { display: inline; }
+  .song-overview .short + b { display: none; }
+}
+@container (max-width: 62px) {
+  .song-overview span { display: none; }
+  .song-overview b { display: inline; }
+}
+@container (max-width: 19px) {
+  .song-overview b { display: none; }
+}

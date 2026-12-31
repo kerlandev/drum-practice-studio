@@ -1,0 +1,250 @@
+header .find-open {
+  border: 1px solid #d9dbdd;
+  background: #fff;
+  margin-right: 16px;
+  font-size: 14px;
+  padding: 0 14px;
+  min-height: 36px;
+}
+header .find-open:hover {
+  background: #ffede5;
+  color: #a83312;
+}
+.find-open svg {
+  width: 17px;
+  height: 17px;
+}
+@media (max-width: 1080px) {
+  .track span,
+  .track b {
+    display: none;
+  }
+}
+@media (max-width: 825px) {
+  header .find-open {
+    margin-right: 4px;
+    padding: 0 10px;
+  }
+  header .volume {
+    max-width: 72px;
+  }
+}
+.finder {
+  width: min(574px, 95vw);
+  padding: 0;
+  color: #21242b;
+  border: 0;
+  box-shadow: 0 24px 100px #05091647;
+  border-radius: 20px;
+  max-height: calc(100dvh - 24px);
+  font-size: 14px;
+}
+.finder::backdrop {
+  background: #13162076;
+  backdrop-filter: blur(3px);
+}
+.finder-body {
+  padding: 22px 26px 20px;
+}
+.find-heading,
+.find-query,
+.offer-heading,
+.offer-actions,
+.found-track,
+.finder a,
+.code-match {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.find-heading,
+.offer-heading,
+.offer-actions {
+  justify-content: space-between;
+}
+.find-heading button {
+  margin-right: -10px;
+}
+.finder h2,
+.finder h3 {
+  margin: 0;
+  letter-spacing: -0.7px;
+}
+.finder h2 {
+  font-size: 23px;
+}
+.finder h3 {
+  font-size: 19px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.finder p {
+  margin: 0 0 17px;
+  color: #5f6570;
+  line-height: 1.45;
+}
+.find-query input {
+  font: inherit;
+  cursor: text;
+  padding: 0 12px;
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #c9cbd0;
+  border-radius: 10px;
+  height: 44px;
+}
+.find-query button {
+  padding: 0 15px;
+  height: 44px;
+  background: #242731;
+  color: white;
+}
+.find-query .primary {
+  background: #e4441c;
+}
+.finder .switch-query {
+  font-size: 13px;
+  min-height: 33px;
+  color: #545b68;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.finder button.switch-query:hover {
+  background: none;
+  color: #ab3313;
+}
+.finding {
+  margin: 16px 0;
+  font-weight: 600;
+}
+.finder a {
+  font-size: 13px;
+  text-decoration: none;
+  gap: 4px;
+  font-weight: 650;
+  color: #2d3544;
+  white-space: nowrap;
+}
+.finder a:hover {
+  text-decoration: underline;
+}
+.found-track {
+  margin: 12px 0 3px;
+  gap: 12px;
+}
+.found-track > svg {
+  stroke: #ee522b;
+  flex-shrink: 0;
+}
+.found-track > div {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.found-track span {
+  line-height: 1.5;
+}
+.recording-code,
+.finder .store-note,
+.finder .privacy,
+.offer-album {
+  color: #626976;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.recording-code {
+  padding-left: 48px;
+  margin-bottom: 13px;
+}
+.offer {
+  border: 1px solid #e2e3e6;
+  border-radius: 13px;
+  padding: 14px 16px 12px;
+  margin-top: 11px;
+}
+.offer-heading {
+  font-size: 15px;
+}
+.offer-heading > span {
+  font-weight: 740;
+}
+.offer-album {
+  overflow-wrap: anywhere;
+}
+.offer-actions {
+  font-size: 12px;
+  color: #60564b;
+  margin-top: 8px;
+  line-height: 1.45;
+}
+.offer-actions a {
+  padding: 7px 10px;
+  background: #f0f2f4;
+  border-radius: 8px;
+}
+.code-match {
+  color: #06745e;
+  font-weight: 620;
+  gap: 4px;
+}
+.check-link {
+  margin: 14px 0;
+  font-size: 13px;
+}
+.check-link summary {
+  cursor: pointer;
+  font-weight: 620;
+}
+.check-link .find-query {
+  margin-top: 10px;
+}
+.finder .store-note {
+  margin-bottom: 10px;
+}
+.finder .privacy {
+  margin-top: 11px;
+  border-top: 1px solid #e0e2e3;
+  padding-top: 12px;
+}
+.finder .find-error {
+  position: static;
+  font-weight: 530;
+  font-size: 13px;
+  line-height: 1.5;
+  background: #fff0eb;
+  color: #9d3817;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+@keyframes turning {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.finder .spin {
+  animation: turning 0.9s linear infinite;
+}
+@media (max-height: 740px) {
+  .finder-body {
+    padding: 12px 20px;
+  }
+  .finder h2 {
+    font-size: 20px;
+  }
+  .finder p {
+    margin-bottom: 10px;
+  }
+  .found-track,
+  .offer,
+  .check-link,
+  .finder .privacy {
+    margin-top: 7px;
+  }
+  .offer {
+    padding: 8px 12px;
+  }
+  .offer-actions {
+    margin-top: 4px;
+  }
+}

@@ -16,7 +16,21 @@ Pocket is an interactive drum-practice app designed to help drummers learn and r
 
 ## About this repository
 
-This is a portfolio overview. The application source and a live-app link are not included.
+The static demo uses one synthetic exercise; personal recordings and the local library backend are not included. Library and song search are unavailable in this version.
+
+[Open the demo](https://kerlandev.github.io/drum-practice-studio/)
+
+## Running locally
+
+Clone the repository and serve the prebuilt demo with Python 3:
+
+```sh
+git clone https://github.com/kerlandev/drum-practice-studio.git
+cd drum-practice-studio
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+Open http://127.0.0.1:8000/ in a browser. To rebuild the frontend, install Node.js and npm, then run `npm ci` and `npm run build` in `demo` and serve `demo/dist` instead.
 
 ---
 
