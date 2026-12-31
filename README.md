@@ -14,10 +14,6 @@ This is a portfolio overview. The application source and a live-app link are not
 
 ## Screenshots
 
-**Landscape kit view**
-
-![Landscape drum kit with color-coded limb cues](pocket-landscape.png)
-
 **Portrait kit view**
 
 <img src="pocket-portrait.png" alt="Portrait drum kit with color-coded limb cues" width="350">
