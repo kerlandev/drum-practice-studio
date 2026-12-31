@@ -2,6 +2,8 @@
 
 Pocket is an interactive drum-practice app designed to help drummers learn and rehearse passages. It pairs a song timeline with a visual drum kit and color-coded cues for left and right hands and feet.
 
+[Open the demo](https://kerlandev.github.io/drum-practice-studio/)
+
 ---
 
 ## What it is
@@ -12,13 +14,18 @@ Pocket is an interactive drum-practice app designed to help drummers learn and r
 - Hits can be added and reviewed, including buzz-roll notation and hi-hat pedal states.
 - Landscape and portrait views.
 
+## Built with
+
+- React and TypeScript
+- esbuild for the frontend bundle
+  
 ---
 
 ## About this repository
 
 The static demo uses one synthetic exercise; personal recordings and the local library backend are not included. Library and song search are unavailable in this version.
 
-[Open the demo](https://kerlandev.github.io/drum-practice-studio/)
+
 
 ## Running locally
 
